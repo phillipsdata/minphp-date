@@ -652,6 +652,8 @@ class DateTest extends PHPUnit_Framework_TestCase
             ),
             array(3, 3, 'n', 'n', null, array('3' => '3')),
             array(4, 3, 'n', 'n', 'UTC', array()),
+            array(1, 3, 'm', 'M', null, array('01' => 'Jan', '02' => 'Feb', '03' => 'Mar')),
+            array(12, 12, 'm', 'F', 'UTC', array('12' => 'December')),
             array(
                 1, 12, 'm', 'n', 'America/Los_Angeles',
                 array(
