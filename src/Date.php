@@ -374,7 +374,7 @@ class Date
                 preg_replace('/ +/', ' ', str_replace(array_keys($patterns), array_values($patterns), $format))
             );
 
-            $month_name = $formatter->format($date);
+            $month_name = trim($formatter->format($date));
 
             if (!empty($month_name)) {
                 return $month_name;
